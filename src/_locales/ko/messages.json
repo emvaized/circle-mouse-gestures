@@ -12,7 +12,7 @@
         "message": "그림자 추가"
     },
     "addDomainConfirm": {
-        "message": "제외된 도메인에 $DOMAIN$을 추가하시겠습니까?",
+        "message": "제외된 도메인에 $DOMAIN$을(를) 추가하시겠습니까?",
         "placeholders": {
             "domain": {
                 "content": "$1",
@@ -27,7 +27,7 @@
         "message": "유령 포인터 표시"
     },
     "addGhostPointerTooltip": {
-        "message": "원이 커서 아래에 있지 않을 때, 원을 기준으로 한 실제 커서 위치를 나타내는 유령포인터를 표시합니다"
+        "message": "원이 커서 아래에 있지 않을 때, 원을 기준으로 한 실제 커서 위치를 나타내는 유령 포인터를 표시합니다"
     },
     "addLabel": {
         "message": "세그먼트 추가"
@@ -525,7 +525,7 @@
         "message": "URL 열기"
     },
     "openUrlHint": {
-        "message": "특수 코드를 사용할 수 있습니다. 예를 들어: \n\n {selection}은 선택한 텍스트, \n{url}은 마우스를 올린 요소의 URL, \n{pageUrl}은 현재 페이지의 URL을 나타냅니다"
+        "message": "특수 코드를 사용할 수 있습니다. 예를 들어: \n\n {selection}은(는) 선택한 텍스트, \n{url}은(는) 마우스를 올린 요소의 URL, \n{pageUrl}은(는) 현재 페이지의 URL을 나타냅니다"
     },
     "page": {
         "message": "페이지"
@@ -678,7 +678,7 @@
         "message": "웹 검색용 URL"
     },
     "searchUrlFormatTooltip": {
-        "message": "선택한 텍스트를 URL에 넣을 곳에는 {selection}을 사용하세요"
+        "message": "선택한 텍스트를 URL에 넣을 곳에는 {selection}을(를) 사용하세요"
     },
     "secondAction": {
         "message": "두 번째 동작"
@@ -792,7 +792,7 @@
         "message": "팝업에서 번역"
     },
     "typeToQuery": {
-        "message": "질문을 입력"
+        "message": "질문 입력"
     },
     "underlineText": {
         "message": "밑줄"
